@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff8f2" />
+    <title>Kanishka ke liye 💖</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Home">K<span>♥</span></a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Theme badlo">☾</button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">EK CHHOTI SI WEBSITE, SIRF TUMHARE LIYE</p>
+          <h1>Hey, Kanishka!<br /><span>You make life brighter.</span></h1>
+          <p class="intro">Yeh little corner tumhari smile, tumhari dosti aur un saari chhoti-chhoti khushiyon ke naam. 💖</p>
+          <a class="primary-btn" href="#notes">Tumhare notes <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Dosti ka heart illustration">
+          <div class="sparkle sparkle-one">✦</div>
+          <div class="heart-card"><span>♥</span><small>bestie<br />energy</small></div>
+          <div class="sparkle sparkle-two">✧</div>
+          <div class="floating-note">You are<br />one of a kind ✨</div>
+        </div>
+      </section>
+
+      <section class="delight section-card">
+        <div>
+          <p class="eyebrow">THODI SI KHUSHI</p>
+          <h2>Aaj ka reminder</h2>
+          <p class="compliment" id="compliment">Tumhari smile kisi bhi din ko better bana sakti hai. 😊</p>
+        </div>
+        <button class="secondary-btn" id="surpriseButton" type="button">Ek aur compliment ✨</button>
+      </section>
+
+      <section class="notes-section" id="notes">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">DIL SE LIKHO</p>
+            <h2>Tumhare notes <span>📝</span></h2>
+            <p>Apne thoughts, reminders ya happy moments yahan save karo.</p>
+          </div>
+          <div class="note-count" id="noteCount">0 notes</div>
+        </div>
+
+        <form class="note-form" id="noteForm">
+          <label class="sr-only" for="noteInput">Apna note likho</label>
+          <textarea id="noteInput" maxlength="300" placeholder="Kuch likhna hai? Yahan likho..." required></textarea>
+          <div class="form-bottom">
+            <span>Sirf tumhare browser mein save hoga 💌</span>
+            <button class="primary-btn" type="submit">Note save karo <span>＋</span></button>
+          </div>
+        </form>
+        <div class="notes-list" id="notesList" aria-live="polite"></div>
+      </section>
+
+      <section class="friendship-card">
+        <span class="friendship-icon">🌷</span>
+        <p>“Good friends make ordinary moments feel special.”</p>
+        <span class="signature">— Tumhari dost, hamesha 💕</span>
+      </section>
+    </main>
+
+    <footer>Made with lots of love for Kanishka <span>♥</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
